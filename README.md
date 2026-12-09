@@ -1,9 +1,9 @@
-# OpenSCAD models
+# 3D models
 
-A collection of 3D printable models made in [OpenSCAD](https://openscad.org/).
+A collection of 3D printable models (OpenSCAD, SolidCraft, etc.).
 Each model lives in its own directory with its own README.
 
-✅ Printed: printed and checked. 🧪 Not print-tested: only checked in OpenSCAD so far.
+✅ Printed: printed and checked. 🧪 Not print-tested: only checked in CAD so far.
 
 | Model | Status | Description |
 |---|---|---|
@@ -12,6 +12,7 @@ Each model lives in its own directory with its own README.
 | [countersink-bits](countersink-bits/) | ✅ Printed | Gridfinity 4x3 bin for countersink drill bits (3 to 6 mm) with deeper shank slots so the bins stack |
 | [led-strip-desk-lamp](led-strip-desk-lamp/) | 🧪 Not print-tested | Parametric LED strip desk lamp, split for standard build plates and support-free printing |
 | [cookie-cutters](cookie-cutters/) | ✅ Printed | Parametric square or circle cookie cutter, thin at the cutting edge and thicker towards the flange |
+| [pexeso-case](pexeso-case/) | 🧪 Not print-tested | Parametric magnetic cases for 51x51mm custom photo pexeso cards (4-corner magnetic box and hinged book-style variants, SolidCraft) |
 
 | Rugged box | OpenClaw |
 |---|---|

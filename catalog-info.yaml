@@ -1,19 +1,20 @@
 apiVersion: backstage.io/v1alpha1
 kind: Component
 metadata:
-  name: openscad-models
-  title: OpenSCAD Models
-  description: Parametric 3D printable models made in OpenSCAD
+  name: 3d-models
+  title: 3D Models
+  description: Parametric 3D printable models collection
   annotations:
-    github.com/project-slug: kadel/openscad-models
-    backstage.io/source-location: url:https://github.com/kadel/openscad-models
+    github.com/project-slug: kadel/3d-models
+    backstage.io/source-location: url:https://github.com/kadel/3d-models
   links:
-    - url: https://github.com/kadel/openscad-models
+    - url: https://github.com/kadel/3d-models
       title: GitHub Repository
     - url: https://openscad.org
       title: OpenSCAD
   tags:
     - openscad
+    - solidcraft
     - 3d-printing
     - parametric
     - cad
