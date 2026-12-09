@@ -6,6 +6,10 @@ Parametric 3D printable cases for **51 × 51 mm** custom photo pexeso cards (**5
 
 ## Variants
 
+| 4-Corner Magnetic Box | Hinged Magnetic Book-Style |
+|---|---|
+| ![4-corner magnetic box](preview.png) | ![Hinged magnetic book-style](preview_book.png) |
+
 ### 1. 4-Corner Magnetic Box (`pexeso-case.*`)
 - **Size:** `68.0 × 68.0 × 56.8 mm` closed (`52.5 × 52.5 × 52.0 mm` inner cavity)
 - **Closure:** 8 × `6 × 1.6 mm` magnets (4 face-to-face in the corners) + front/back anti-shear alignment lips
