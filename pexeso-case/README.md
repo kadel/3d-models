@@ -1,7 +1,5 @@
 # Pexeso Card Case (parametric, SolidCraft)
 
-> **Not print-tested yet.** Only checked in SolidCraft so far.
-
 ![Pexeso card case](preview.png)
 
 Parametric 3D printable 4-corner magnetic box for **51 × 51 mm** custom photo pexeso cards (**50 mm** stack thickness), modeled in SolidCraft with **`6 × 1.6 mm` neodymium magnet** closures. Both parts print flat on `Z = 0` with no supports.
