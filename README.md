@@ -12,7 +12,7 @@ Each model lives in its own directory with its own README.
 | ![Countersink bits](countersink-bits/preview.png) | [countersink-bits](countersink-bits/) | OpenSCAD | ✅ Printed | Gridfinity 4x3 bin for countersink drill bits (3 to 6 mm) with deeper shank slots so the bins stack |
 | ![LED strip desk lamp](led-strip-desk-lamp/preview.png) | [led-strip-desk-lamp](led-strip-desk-lamp/) | OpenSCAD | 🧪 Not print-tested | Parametric LED strip desk lamp, split for standard build plates and support-free printing |
 | ![Cookie cutters](cookie-cutters/preview_circle.png) | [cookie-cutters](cookie-cutters/) | OpenSCAD | ✅ Printed | Parametric square or circle cookie cutter, thin at the cutting edge and thicker towards the flange |
-| ![Pexeso card case](pexeso-case/preview_book.png) | [pexeso-case](pexeso-case/) | SolidCraft | 🧪 Not print-tested | Parametric magnetic cases for 51×51 mm custom photo pexeso cards (4-corner magnetic box and hinged book-style variants) |
+| ![Pexeso card case](pexeso-case/preview.png) | [pexeso-case](pexeso-case/) | SolidCraft | 🧪 Not print-tested | Parametric 4-corner magnetic case for 51×51 mm custom photo pexeso cards |
 
 ## Licenses
 
