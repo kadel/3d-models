@@ -13,6 +13,8 @@ Each model lives in its own directory with its own README.
 | ![LED strip desk lamp](led-strip-desk-lamp/preview.png) | [led-strip-desk-lamp](led-strip-desk-lamp/) | OpenSCAD | 🧪 Not print-tested | Parametric LED strip desk lamp, split for standard build plates and support-free printing |
 | ![Cookie cutters](cookie-cutters/preview_circle.png) | [cookie-cutters](cookie-cutters/) | OpenSCAD | ✅ Printed | Parametric square or circle cookie cutter, thin at the cutting edge and thicker towards the flange |
 | ![Pexeso card case](pexeso-case/preview.png) | [pexeso-case](pexeso-case/) | SolidCraft | ✅ Printed | Parametric 4-corner magnetic case for 51×51 mm custom photo pexeso cards |
+| ![Wall calendar hook](calendar-hook/preview.png) | [calendar-hook](calendar-hook/) | SolidCraft | 🧪 Not print-tested | Small adhesive-mounted cabinet wall hook with a 4.8 mm upward-tilted spike for hanging paper or a wall calendar |
+| ![EDC case](edc-case/preview_open.png) | [edc-case](edc-case/) | SolidCraft | 🧪 Not print-tested | Parametric magnetic-locking sliding dovetail EDC case for a Leatherman Wave+ and Nitecore NU25 headlamp (half-open for Leatherman-only access) |
 
 ## Licenses
 
